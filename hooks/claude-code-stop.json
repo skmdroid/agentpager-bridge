@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "agentpager notify \"Claude finished: $CLAUDE_PROJECT_NAME\""
+          }
+        ]
+      }
+    ]
+  }
+}
